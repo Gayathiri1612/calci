@@ -1,0 +1,38 @@
+body{
+    background-image: url("https://t4.ftcdn.net/jpg/03/03/52/05/240_F_303520596_RPlRH6ZXN0vrUwhiAuerT4puFjqOlFq3.jpg");
+    background-size:cover ;
+    background-attachment: fixed;
+    background-repeat:no-repeat ;
+}
+
+  table{
+    border: 10px solid transparent;
+    padding: 5px;
+    border-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBpyFt2tVhPtLbabNlceHEvNKTzD-pyqMHVCIT2C_jy06Hfpw4iMf44Id90AsKGXm6Hcg&usqp=CAU") 30 round;
+  }
+  table, th, td {
+    border: 30px solid;
+    background-color:bisque;
+  }
+
+  table,tr{
+      color:azure;
+  } 
+ tr :hover{
+    color:bisque;
+    font-size: 30px;
+    background-color:violet;
+    animation-name: automatic;
+    animation-duration: 4s;
+  }
+  
+  @keyframes automatic {
+    from {background-color:rgb(131, 189, 131);}
+    to {background-color: rgb(172, 172, 93);}
+  }
+  #res{
+      width: 300px;
+      height: 30px;
+      background-color: azure;
+
+  }
